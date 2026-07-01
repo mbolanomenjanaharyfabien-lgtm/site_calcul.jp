@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calcule_js</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navigation">
+            <div class="logo">
+                <h1 class="h1">calcul. <span>jp</span> </h1>
+            </div>
+            <div class="navbar">
+                <nav class="nav">
+                    <a class="lien_acc" href="accueil.html">Accueil</a>
+                    <a class="lien_acc" href="#">Calcul</a>
+                    <a class="lien_acc" href="contact.html">Contact</a>
+                
+                </nav>
+            </div>
+            <div class="boutton">
+                <button id="sombre" class="sombre" onclick="sommbre()">Sombre</button>
+                <button id="claire" class="claire" onclick="claire()">Claire</button>
+            </div>
+        </div>
+    </header>
+    <section class="calcul">
+        <div class="boite_de_calcul">
+            <h1 class="titre">calcule de a et b</h1>
+            <label for="">A</label>
+            <input id="val_a" type="number" placeholder="Entrer la valeur de a " ><br>
+            <label for="">signe</label>
+            <input id="val_s" type="text" placeholder="Entrer la signe "><br>
+            <label for="">B</label>
+            <input id="val_b" type="number" placeholder="Entrer la valeur de b" ><br>
+            <button class="btn" onclick="cal_ab()">calculer</button>
+            <button class="btn2" onclick="annuler()">Annuler</button>
+            <h2 class="resultas">Resultat</h2>
+            <input id="resultat" type="number" >
+        </div>
+
+        <div class="boite_de_calcul" id=" calcul première Degre ">
+            <h1 class="titre">Calcul première Degré<p>ax + b = 0</p></h1>
+            <label for="">A</label>
+            <input type="number" id="a" placeholder="Entrer la valeur de a "><br>
+            <label for="">B</label>
+            <input type="number" id="b" placeholder="Entrer la valeur de b "><br>
+            <button class="btn" onclick="prem_deg()">calculer</button>
+            <button class="btn2" onclick="annul()">Annuler</button>
+            <h2 class="resultas">Resultat</h2>
+            <input id="resultat_pd" type="text" >
+        </div>
+
+         <div class="boite_de_calcul" id=" calule second Degrer ">
+            <h1 class="titre">calcule second Degré <p>ax<sup>2</sup> + bx + c = 0</p> </h1>
+            <label for="">A</label>
+            <input type="number" id="x" placeholder="Entrer la valeur de a "><br>
+            <label for="">B</label>
+            <input type="number" id="y" placeholder="Entrer la valeur de b "><br>
+            <label for="">C</label>
+            <input type="number" id="c" placeholder="Entrer la valeur de c "><br>
+            <button class="btn" onclick="second_deg()">calculer</button>
+            <button class="btn2" onclick="sup()">Annuler</button>
+            <h2 class="resultas">Resultat</h2>
+            <input id="resultat_sd" type="text" >
+        </div>
+    </section>
+    <script src="script.js"></script>   
+</body>
+</html>
